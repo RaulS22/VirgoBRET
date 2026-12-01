@@ -130,10 +130,10 @@ for hw in hw:
     df_2023 = df_total[df_total['year'] == "2023"]
     df_2024 = df_total[df_total['year'] == "2024"]
     df_2025 = df_total[df_total['year'] == "2025"]
-    df_2022.to_parquet(f"center_year_TERZ_parquets/SENA_HHZ_hw{hw}_ont{ot}_2022.parquet")
-    df_2023.to_parquet(f"center_year_TERZ_parquets/SENA_HHZ_hw{hw}_ont{ot}_2023.parquet")
-    df_2024.to_parquet(f"center_year_TERZ_parquets/SENA_HHZ_hw{hw}_ont{ot}_2024.parquet")
-    df_2025.to_parquet(f"center_year_TERZ_parquets/SENA_HHZ_hw{hw}_ont{ot}_2025.parquet")
+    df_2022.to_parquet(f"center_year_SENA_parquets/SENA_HHZ_hw{hw}_ont{ot}_2022.parquet")
+    df_2023.to_parquet(f"center_year_SENA_parquets/SENA_HHZ_hw{hw}_ont{ot}_2023.parquet")
+    df_2024.to_parquet(f"center_year_SENA_parquets/SENA_HHZ_hw{hw}_ont{ot}_2024.parquet")
+    df_2025.to_parquet(f"center_year_SENA_parquets/SENA_HHZ_hw{hw}_ont{ot}_2025.parquet")
     df_2022.head(5)
     df_2023.head(5)
     df_2024.head(5)
